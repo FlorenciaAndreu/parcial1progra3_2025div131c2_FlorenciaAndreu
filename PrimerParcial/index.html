@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Frutería</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">Frutería</div>
+
+    <div class="center">
+      <span id="alumno-nombre"></span>
+      <input id="filtro-input" type="text" placeholder="Buscar..." />
+    </div>
+
+    <div class="right">
+      <div id="carrito-count">Carrito: 0 productos</div>
+    </div>
+  </nav>
+
+  <!-- Controles: Título y botones para ordenar -->
+  <section class="controls">
+    <h2>Nuestras frutas</h2>
+    <div class="botones-orden">
+      <button id="orden-nombre">Ordenar por nombre</button>
+      <button id="orden-precio">Ordenar por precio (menor a mayor)</button>
+    </div>
+  </section>
+
+  <!-- Contenedor productos -->
+  <main>
+    <div id="productos-container" class="productos-container"></div>
+  </main>
+
+  <!-- Carrito -->
+  <section class="carrito-section">
+    <h2>Carrito</h2>
+    <ul id="carrito-list" class="carrito-list"></ul>
+
+    <div class="carrito-footer">
+      <button id="vaciar-carrito" class="vaciar-btn">Vaciar Carrito</button>
+      <div class="total-text">Total: $<span id="total-carrito">0</span></div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

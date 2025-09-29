@@ -1,0 +1,207 @@
+/*EJERCICIO 10: Estilar la pagina acorde a la imagen sample.png */
+
+/* BASE */
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #222;
+    line-height: 1.4;
+    padding-bottom: 60px;
+}
+
+/* NAV */
+.nav {
+    background: #13984d; 
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.nav .brand {
+    font-size: 20px;
+    font-weight: 200;
+}
+.nav .center { 
+    font-size: 14px; 
+    font-weight: 200; 
+}
+
+.nav .right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+#filtro-input {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #222; 
+    width: 220px;
+    margin-left: 70px;
+}
+
+/* CONTROLS */
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+.controls h2 {
+    text-align: center;
+    width: 100%;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+.botones-orden {
+    display: flex;
+    gap: 10px;
+}
+.botones-orden button {
+    background: #2ac36c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* PRODUCTOS: contenedor y cards */
+.productos-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;               /* filas */
+    justify-content: flex-start;
+    padding: 0 20px 20px 20px;
+}
+.card-producto {
+    width: calc( (100% - 6 * 18px) / 7 ); 
+    min-width: 160px;
+    max-width: 210px;
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.07);
+    border-radius: 6px;
+    padding: 14px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-producto img {
+    height: 110px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.card-producto h3 {
+    font-size: 16px;
+    text-transform: lowercase;
+    margin-top: 8px;
+    font-weight: 700;
+}
+.card-producto p {
+    font-size: 14px;
+    color: #444;
+}
+.card-producto button {
+    margin-top: auto; 
+    background: #2ac36c;
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* se mueve el boton hacia arriba */
+.card-producto button:hover { 
+    transform: translateY(-3px); 
+} 
+
+
+/* CARRITO */
+
+.carrito-section {
+    background: #f6f7f8;
+    margin-top: 26px;
+    padding: 26px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+}
+.carrito-section h2 {
+    text-align: center;
+    margin-bottom: 18px;
+}
+.carrito-list {
+    max-width: 1100px;
+    margin: 0 auto;
+    list-style: none;
+    padding: 10px 20px;
+}
+.bloque-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 12px 16px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.04);
+}
+.nombre-item { 
+    font-weight: 600; 
+    color: #333; 
+}
+
+.boton-eliminar {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-eliminar:hover { opacity: 0.95; }
+
+/* Vaciar carrito y total */
+.carrito-footer {
+    max-width: 1100px;
+    margin: 18px auto 40px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+.vaciar-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.total-text { 
+    font-weight: 700; 
+    font-size: 18px; 
+    color: #222; 
+}
+
+
